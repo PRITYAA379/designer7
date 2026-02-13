@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRITAM JAGTAP | The 2026 Architect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #E2B05E; --black: #030303; --accent: #ffffff; }
+        body { background-color: var(--black); color: white; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .serif { font-family: 'Playfair Display', serif; }
+        
+        /* CINEMATIC GEOMETRY */
+        .glass-card { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        
+        .circle-blur {
+            position: absolute; border-radius: 50%;
+            filter: blur(120px); opacity: 0.2; mix-blend-mode: overlay;
+            background: radial-gradient(circle, var(--gold), transparent 70%);
+            animation: pulse 8s infinite alternate;
+        }
+        @keyframes pulse { 0% { transform: scale(1) translate(0, 0); } 100% { transform: scale(1.2) translate(5%, 5%); } }
+        /* 3D BOOK ENGINE - RECALIBRATED */
+        .book-stage { perspective: 2000px; width: 100%; height: 600px; display: flex; align-items: center; justify-content: center; }
+        .book-wrap {
+            width: 350px; height: 500px; position: relative;
+            transform-style: preserve-3d;
+            transform: rotateY(-30deg) rotateX(10deg);
+            transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .book-wrap:hover { transform: rotateY(0deg) rotateX(0deg) scale(1.05); }
+        
+        .book-front {
+            position: absolute; width: 100%; height: 100%;
+            background: url('https://i.ibb.co/s9txqfQX/Screenshot-2026-02-13-165003.png');
+            background-size: cover; background-position: center;
+            box-shadow: inset 0 0 100px rgba(0,0,0,0.5), 30px 30px 60px rgba(0,0,0,0.8);
+            border-radius: 2px 8px 8px 2px; z-index: 2;
+        }
+        
+        .book-side {
+            position: absolute; width: 60px; height: 100%;
+            background: #111; left: -30px;
+            transform: rotateY(-90deg);
+            background-image: linear-gradient(to right, #000, #222, #000);
+            box-shadow: inset 0 0 10px rgba(0,0,0,1);
+        }
+        .cta-gold {
+            background: linear-gradient(135deg, #E2B05E 0%, #B38947 100%);
+            color: black; transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative; overflow: hidden;
+        }
+        .cta-gold:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(226, 176, 94, 0.3); color: white; }
+        .price-hero { font-size: 15vw; font-weight: 900; line-height: 0.8; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,0.2); }
+    </style>
+</head>
+<body class="selection:bg-[var(--gold)] selection:text-black">
+    <!-- AMBIENCE -->
+    <div class="fixed inset-0 z-[-1] overflow-hidden">
+        <div class="circle-blur w-[800px] h-[800px] -top-[200px] -left-[200px]"></div>
+        <div class="circle-blur w-[600px] h-[600px] bottom-0 right-0" style="background: radial-gradient(circle, #3b82f6, transparent); opacity: 0.1;"></div>
+    </div>
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full z-[100] px-8 py-8 flex justify-between items-center bg-black/50 backdrop-blur-xl border-b border-white/5">
+        <div class="flex items-center gap-4">
+            <span class="serif italic text-2xl font-black tracking-tighter">PJ</span>
+            <div class="h-4 w-[1px] bg-white/20"></div>
+            <span class="text-[10px] tracking-[0.4em] font-bold uppercase opacity-60">Architect 2026</span>
+        </div>
+        <a href="https://wa.me/919372035409" class="text-[10px] font-black tracking-[0.2em] uppercase px-6 py-3 border border-white/10 hover:border-[var(--gold)] transition-all">Consultation</a>
+    </nav>
+    <!-- HERO -->
+    <section class="min-h-screen pt-40 px-6 flex flex-col items-center justify-center text-center">
+        <h2 class="text-[var(--gold)] text-xs font-black tracking-[0.6em] uppercase mb-8">Synthesis Protocol Engaged</h2>
+        <h1 class="text-7xl md:text-[10vw] serif italic leading-[0.8] mb-12">
+            The Art of <br> <span class="text-white">Conversion.</span>
+        </h1>
+        <p class="max-w-3xl text-xl md:text-2xl font-light text-white/50 leading-relaxed mb-12">
+            Architecting high-fidelity sales environments for elite brands. 
+            <span class="text-white">Zero templates. Absolute dominance.</span>
+        </p>
+        <div class="flex flex-col md:flex-row gap-6">
+            <a href="https://wa.me/919372035409" class="cta-gold px-12 py-6 font-black text-sm tracking-widest uppercase">Start Project — ₹20K</a>
+            <a href="#gift" class="px-12 py-6 border border-white/20 font-black text-sm tracking-widest uppercase hover:bg-white hover:text-black transition-all">Claim Executive Gift</a>
+        </div>
+    </section>
+    <!-- THE GIFT: 3D BOOK REVEAL -->
+    <section id="gift" class="py-40 px-6 relative">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div class="order-2 lg:order-1 book-stage">
+                <div class="book-wrap" id="3d-book">
+                    <div class="book-side"></div>
+                    <div class="book-front"></div>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2">
+                <div class="inline-block px-4 py-1 bg-[var(--gold)] text-black text-[10px] font-black tracking-[0.3em] uppercase mb-8">Exclusive Asset</div>
+                <h3 class="text-6xl md:text-8xl serif italic leading-none mb-8">Master Your <br> <span class="text-[var(--gold)]">Emotions.</span></h3>
+                <p class="text-xl text-white/60 leading-relaxed mb-10 font-light italic">
+                    "To architect the world, one must first architect the self." 
+                    I am gifting a complimentary copy of my highest-recommended strategy guide to every new client. Build your mind while I build your empire.
+                </p>
+                <div class="flex flex-col gap-4">
+                    <a href="https://amzn.in/d/0fKdjYxD" target="_blank" class="text-2xl font-black serif italic border-b-4 border-[var(--gold)] w-fit pb-2 hover:text-[var(--gold)] transition-all">Claim Your Copy via Amazon →</a>
+                    <p class="text-xs tracking-widest opacity-40 uppercase mt-4 italic font-bold">Complimentary for the 2026 cohort</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- BENTO GRID -->
+    <section class="py-40 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+            <div class="md:col-span-8 glass-card p-12 rounded-3xl group">
+                <span class="text-[var(--gold)] text-xs font-black tracking-widest">01 / VELOCITY</span>
+                <h4 class="text-5xl serif italic my-6">4-Day Synthesis.</h4>
+                <p class="text-white/40 text-lg">From zero to deployment in 96 hours. I operate at the speed of the 2026 market. Precision execution, no delays.</p>
+            </div>
+            <div class="md:col-span-4 bg-white p-12 rounded-3xl text-black">
+                <span class="text-black/40 text-xs font-black tracking-widest uppercase">02 / MODEL</span>
+                <h4 class="text-4xl serif italic my-6">Flat Rate.</h4>
+                <p class="font-bold text-xl mb-4">₹20,000</p>
+                <p class="opacity-60 text-sm">Full landing page. Mobile optimized. 3D effects. High-conversion copy.</p>
+            </div>
+            <div class="md:col-span-4 border border-[var(--gold)]/20 p-12 rounded-3xl flex flex-col justify-between hover:bg-[var(--gold)]/5 transition-colors">
+                <h4 class="text-3xl serif italic">3 High-Tier Re-Edits.</h4>
+                <p class="text-sm opacity-50 mt-4">We refine until the conversion architecture is flawless.</p>
+            </div>
+            <div class="md:col-span-8 glass-card p-12 rounded-3xl flex flex-col md:flex-row gap-12 items-center">
+                <div>
+                    <h4 class="text-4xl serif italic mb-4">The Bargain.</h4>
+                    <p class="text-white/40 mb-8">If your project is high-impact, I'm open to negotiation. Let's discuss the vision.</p>
+                    <a href="https://wa.me/919372035409?text=Bargain%20Protocol" class="text-xs font-black tracking-widest border-b border-white hover:text-[var(--gold)] hover:border-[var(--gold)] transition-all">START NEGOTIATION</a>
+                </div>
+                <div class="grid grid-cols-2 gap-4 w-full">
+                    <div class="p-4 border border-white/5 rounded-xl text-[10px] font-bold text-center">3D TRANSFORMS</div>
+                    <div class="p-4 border border-white/5 rounded-xl text-[10px] font-bold text-center">BENTO UI</div>
+                    <div class="p-4 border border-white/5 rounded-xl text-[10px] font-bold text-center">SVG FILTERS</div>
+                    <div class="p-4 border border-white/5 rounded-xl text-[10px] font-bold text-center">KINETIC TYPE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- GIANT PRICING -->
+    <section class="py-40 text-center overflow-hidden">
+        <div class="price-hero italic select-none">₹20,000</div>
+        <p class="text-xs tracking-[1.5em] font-black opacity-30 mt-8 uppercase">Standard Architecture Fee</p>
+    </section>
+    <!-- FOOTER CTA -->
+    <footer class="py-40 px-6 border-t border-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl md:text-8xl serif italic mb-12 leading-none">The Future <br> <span class="text-[var(--gold)]">is Written.</span></h2>
+            <div class="flex flex-col md:flex-row gap-8 justify-center items-center">
+                <a href="https://wa.me/919372035409" class="cta-gold px-16 py-8 font-black text-xl italic hover:scale-105 transition-transform">MESSAGE PRITAM</a>
+                <a href="https://amzn.in/d/0fKdjYxD" target="_blank" class="text-white/40 hover:text-white transition-colors text-sm font-bold tracking-widest uppercase">Get the free book first</a>
+            </div>
+            <p class="mt-40 text-[10px] tracking-[1em] opacity-20 uppercase">Pritam Jagtap • MMXXVI</p>
+        </div>
+    </footer>
+    <script>
+        // PARALLAX 3D BOOK EFFECT
+        const book = document.getElementById('3d-book');
+        const section = document.getElementById('gift');
+        section.addEventListener('mousemove', (e) => {
+            const rect = section.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - 0.5;
+            const y = (e.clientY - rect.top) / rect.height - 0.5;
+            
+            book.style.transform = `rotateY(${x * 50}deg) rotateX(${-y * 50}deg) scale(1.1)`;
+        });
+        section.addEventListener('mouseleave', () => {
+            book.style.transform = `rotateY(-30deg) rotateX(10deg) scale(1)`;
+        });
+        // REVEAL ANIMATION
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('section, div.glass-card').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(40px)";
+            el.style.transition = "all 1s cubic-bezier(0.23, 1, 0.32, 1)";
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
